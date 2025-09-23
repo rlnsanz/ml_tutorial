@@ -7,7 +7,7 @@ import torch.utils.data as torchdata
 from random import randint
 import numpy as np
 
-import flor
+import flordb as flor
 
 # Device configuration
 device = torch.device(

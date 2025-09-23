@@ -5,4 +5,4 @@ pillow
 tqdm
 matplotlib
 tensorboard
-flordb
+flordb>=3.4.10
