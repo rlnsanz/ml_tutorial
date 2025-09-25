@@ -6,7 +6,7 @@ import torch.utils.data as torchdata
 
 from random import randint
 import numpy as np
-
+import mlflow
 import flordb as flor
 
 # Device configuration
@@ -95,7 +95,7 @@ def validate(val_loader: torchdata.DataLoader):
             correct += (predicted == labels).sum().item()
     return int(correct), int(total)
 
-
+mlflow.autolog()
 print_every = flor.arg("print_every", 500)
 
 with flor.checkpointing(model=model, optimizer=optimizer):
