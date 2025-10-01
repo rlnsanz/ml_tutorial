@@ -97,8 +97,8 @@ def validate(val_loader: torchdata.DataLoader):
 
 mlflow.autolog()
 print_every = flor.arg("print_every", 500)
-with mlflow.start_run():
-    with flor.checkpointing(model=model, optimizer=optimizer):
+with flor.checkpointing(model=model, optimizer=optimizer):
+    with mlflow.start_run():
         for epoch in flor.loop("epoch", range(num_epochs)):
             for i, (images, labels) in flor.loop("step", enumerate(train_loader)):
                 # Move tensors to the configured device

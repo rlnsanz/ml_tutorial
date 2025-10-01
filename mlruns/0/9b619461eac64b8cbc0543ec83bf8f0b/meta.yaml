@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/erickduarte/git/ml_tutorial/mlruns/0/9b619461eac64b8cbc0543ec83bf8f0b/artifacts
+end_time: 1759340549314
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 9b619461eac64b8cbc0543ec83bf8f0b
+run_name: aged-squid-801
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759340527005
+status: 3
+tags: []
+user_id: erickduarte
