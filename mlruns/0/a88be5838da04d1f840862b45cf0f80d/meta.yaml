@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/erickduarte/git/ml_tutorial/mlruns/0/a88be5838da04d1f840862b45cf0f80d/artifacts
+end_time: 1759346415754
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: a88be5838da04d1f840862b45cf0f80d
+run_name: skittish-ant-214
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759346392703
+status: 3
+tags: []
+user_id: erickduarte
