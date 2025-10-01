@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/erickduarte/git/ml_tutorial/mlruns/0/121f17c06bcd4f1d863b643afb09fa9b/artifacts
+end_time: 1759343252285
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 121f17c06bcd4f1d863b643afb09fa9b
+run_name: dazzling-crow-107
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759343252275
+status: 3
+tags: []
+user_id: erickduarte

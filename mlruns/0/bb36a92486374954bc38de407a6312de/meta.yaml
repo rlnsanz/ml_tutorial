@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/erickduarte/git/ml_tutorial/mlruns/0/bb36a92486374954bc38de407a6312de/artifacts
+end_time: 1759343251803
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: bb36a92486374954bc38de407a6312de
+run_name: redolent-cod-510
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759343227619
+status: 3
+tags: []
+user_id: erickduarte

@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/erickduarte/git/ml_tutorial/mlruns/0/54e4bbf09ee349c799bb23f19629dcd0/artifacts
+end_time: 1759343159896
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 54e4bbf09ee349c799bb23f19629dcd0
+run_name: magnificent-bee-989
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759343159888
+status: 3
+tags: []
+user_id: erickduarte

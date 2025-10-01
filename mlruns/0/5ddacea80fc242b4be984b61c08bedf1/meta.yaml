@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/erickduarte/git/ml_tutorial/mlruns/0/5ddacea80fc242b4be984b61c08bedf1/artifacts
+end_time: 1759343159425
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 5ddacea80fc242b4be984b61c08bedf1
+run_name: righteous-calf-937
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759343138024
+status: 3
+tags: []
+user_id: erickduarte
