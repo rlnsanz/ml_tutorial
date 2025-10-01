@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/erickduarte/git/ml_tutorial/mlruns/0/536e09a7ef134d24a7bb0d7009ca60b3/artifacts
+end_time: 1759346075461
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 536e09a7ef134d24a7bb0d7009ca60b3
+run_name: dashing-squid-221
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759346070908
+status: 4
+tags: []
+user_id: erickduarte
