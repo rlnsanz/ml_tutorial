@@ -134,14 +134,9 @@ with mlflow.start_run():
                     "loss", loss_value, step=epoch * len(train_loader) + i
                 )
 
-        correct, total = validate(get_val_loader())
-        mlflow.log_metric(
-            "val_acc",
-            flor.log(
-                "val_acc", 100 * correct / total, step=(epoch + 1) * len(train_loader)
-            ),
-        )
-        # flor.log("val_acc", 100 * correct / total)
+    correct, total = validate(get_val_loader())
+    mlflow.log_metric("val_acc", flor.log("val_acc", 100 * correct / total))
+    # flor.log("val_acc", 100 * correct / total)
 
     correct, total = validate(test_loader)
     mlflow.log_metric("accuracy", 100 * correct / total)

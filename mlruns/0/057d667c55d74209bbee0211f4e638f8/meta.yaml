@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/erickduarte/git/ml_tutorial/mlruns/0/057d667c55d74209bbee0211f4e638f8/artifacts
+end_time: 1759346300748
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 057d667c55d74209bbee0211f4e638f8
+run_name: nimble-cat-449
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759346278208
+status: 3
+tags: []
+user_id: erickduarte
