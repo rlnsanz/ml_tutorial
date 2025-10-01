@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/erickduarte/git/ml_tutorial/mlruns/0/f51d64bbc253441cb4d3533f6799f18c/artifacts
+end_time: 1759345765326
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: f51d64bbc253441cb4d3533f6799f18c
+run_name: judicious-cat-849
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759345760819
+status: 4
+tags: []
+user_id: erickduarte
