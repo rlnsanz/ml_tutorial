@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/erickduarte/git/ml_tutorial/mlruns/0/6a96e97aafd94124b0334b2657688eab/artifacts
+end_time: 1759340155808
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 6a96e97aafd94124b0334b2657688eab
+run_name: abrasive-hog-57
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759340133517
+status: 3
+tags: []
+user_id: erickduarte

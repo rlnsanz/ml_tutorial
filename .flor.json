@@ -1,7 +1,7 @@
 [
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": null,
     "name": "device",
@@ -10,16 +10,16 @@
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": null,
     "name": "seed",
-    "value": 7990,
+    "value": 3517,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": null,
     "name": "hidden",
@@ -28,7 +28,7 @@
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": null,
     "name": "epochs",
@@ -37,7 +37,7 @@
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": null,
     "name": "batch_size",
@@ -46,7 +46,7 @@
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": null,
     "name": "lr",
@@ -55,7 +55,7 @@
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": null,
     "name": "print_every",
@@ -64,21 +64,21 @@
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": null,
     "name": "delta::prefix",
-    "value": 5.885895041000001,
+    "value": 0.3493514580000001,
     "type": 3
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": 1952687381258306619,
+      "ctx_id": -5468984853253665726,
       "p_ctx": {
-        "ctx_id": -1516048533854268870,
+        "ctx_id": 8584904835563045618,
         "p_ctx": null,
         "name": "epoch",
         "iteration": 1,
@@ -89,17 +89,17 @@
       "value": null
     },
     "name": "loss",
-    "value": 0.4076881408691406,
+    "value": 0.2559177875518799,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": -1041800355154050465,
+      "ctx_id": 2351025745687700748,
       "p_ctx": {
-        "ctx_id": -1516048533854268870,
+        "ctx_id": 8584904835563045618,
         "p_ctx": null,
         "name": "epoch",
         "iteration": 1,
@@ -110,17 +110,17 @@
       "value": null
     },
     "name": "loss",
-    "value": 0.16888228058815002,
+    "value": 0.09904464334249496,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": -4092538681442545068,
+      "ctx_id": -5547336749790119811,
       "p_ctx": {
-        "ctx_id": -1516048533854268870,
+        "ctx_id": 8584904835563045618,
         "p_ctx": null,
         "name": "epoch",
         "iteration": 1,
@@ -131,47 +131,47 @@
       "value": null
     },
     "name": "loss",
-    "value": 0.026509026065468788,
+    "value": 0.12791258096694946,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": -1516048533854268870,
+      "ctx_id": 8584904835563045618,
       "p_ctx": null,
       "name": "epoch",
       "iteration": 1,
       "value": "0"
     },
     "name": "delta::loop",
-    "value": 6.363218625000002,
+    "value": 4.549446083,
     "type": 3
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": -1516048533854268870,
+      "ctx_id": 8584904835563045618,
       "p_ctx": null,
       "name": "epoch",
       "iteration": 1,
       "value": "0"
     },
     "name": "val_acc",
-    "value": 95.85,
+    "value": 97.05,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": -216868104144989310,
+      "ctx_id": 2309569641887145633,
       "p_ctx": {
-        "ctx_id": -7967194022558728786,
+        "ctx_id": -517726690868548521,
         "p_ctx": null,
         "name": "epoch",
         "iteration": 2,
@@ -182,17 +182,17 @@
       "value": null
     },
     "name": "loss",
-    "value": 0.07823951542377472,
+    "value": 0.3454723060131073,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": 6952133040659977762,
+      "ctx_id": -3387694821830629921,
       "p_ctx": {
-        "ctx_id": -7967194022558728786,
+        "ctx_id": -517726690868548521,
         "p_ctx": null,
         "name": "epoch",
         "iteration": 2,
@@ -203,17 +203,17 @@
       "value": null
     },
     "name": "loss",
-    "value": 0.028145398944616318,
+    "value": 0.09123154729604721,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": -323745427188903185,
+      "ctx_id": -8111650902891310757,
       "p_ctx": {
-        "ctx_id": -7967194022558728786,
+        "ctx_id": -517726690868548521,
         "p_ctx": null,
         "name": "epoch",
         "iteration": 2,
@@ -224,47 +224,47 @@
       "value": null
     },
     "name": "loss",
-    "value": 0.02817695587873459,
+    "value": 0.039116572588682175,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": -7967194022558728786,
+      "ctx_id": -517726690868548521,
       "p_ctx": null,
       "name": "epoch",
       "iteration": 2,
       "value": "1"
     },
     "name": "delta::loop",
-    "value": 5.7171826249999995,
+    "value": 4.269608957999999,
     "type": 3
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": -7967194022558728786,
+      "ctx_id": -517726690868548521,
       "p_ctx": null,
       "name": "epoch",
       "iteration": 2,
       "value": "1"
     },
     "name": "val_acc",
-    "value": 98.05,
+    "value": 97.9,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": 1343938753746864472,
+      "ctx_id": -120042123341851909,
       "p_ctx": {
-        "ctx_id": -3696468087116146769,
+        "ctx_id": -8815803776209889749,
         "p_ctx": null,
         "name": "epoch",
         "iteration": 3,
@@ -275,17 +275,17 @@
       "value": null
     },
     "name": "loss",
-    "value": 0.006031258497387171,
+    "value": 0.01409875974059105,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": 7374386046908461917,
+      "ctx_id": 4560851390126864332,
       "p_ctx": {
-        "ctx_id": -3696468087116146769,
+        "ctx_id": -8815803776209889749,
         "p_ctx": null,
         "name": "epoch",
         "iteration": 3,
@@ -296,17 +296,17 @@
       "value": null
     },
     "name": "loss",
-    "value": 0.021159561350941658,
+    "value": 0.014083918184041977,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": -2936538205008536787,
+      "ctx_id": -3681895333967475916,
       "p_ctx": {
-        "ctx_id": -3696468087116146769,
+        "ctx_id": -8815803776209889749,
         "p_ctx": null,
         "name": "epoch",
         "iteration": 3,
@@ -317,47 +317,47 @@
       "value": null
     },
     "name": "loss",
-    "value": 0.1638811081647873,
+    "value": 0.10960092395544052,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": -3696468087116146769,
+      "ctx_id": -8815803776209889749,
       "p_ctx": null,
       "name": "epoch",
       "iteration": 3,
       "value": "2"
     },
     "name": "delta::loop",
-    "value": 5.071346082999995,
+    "value": 4.326038875000002,
     "type": 3
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": -3696468087116146769,
+      "ctx_id": -8815803776209889749,
       "p_ctx": null,
       "name": "epoch",
       "iteration": 3,
       "value": "2"
     },
     "name": "val_acc",
-    "value": 97.85,
+    "value": 97.3,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": -2737251198239739112,
+      "ctx_id": -2741039418308816436,
       "p_ctx": {
-        "ctx_id": -5274830965328455013,
+        "ctx_id": 3956617842028305678,
         "p_ctx": null,
         "name": "epoch",
         "iteration": 4,
@@ -368,17 +368,17 @@
       "value": null
     },
     "name": "loss",
-    "value": 0.004324119538068771,
+    "value": 0.003919387236237526,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": -3357567033790894901,
+      "ctx_id": -5272790220559061982,
       "p_ctx": {
-        "ctx_id": -5274830965328455013,
+        "ctx_id": 3956617842028305678,
         "p_ctx": null,
         "name": "epoch",
         "iteration": 4,
@@ -389,17 +389,17 @@
       "value": null
     },
     "name": "loss",
-    "value": 0.0028193064499646425,
+    "value": 0.03723854199051857,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": -2061844257395935505,
+      "ctx_id": 8765083270383669827,
       "p_ctx": {
-        "ctx_id": -5274830965328455013,
+        "ctx_id": 3956617842028305678,
         "p_ctx": null,
         "name": "epoch",
         "iteration": 4,
@@ -410,47 +410,47 @@
       "value": null
     },
     "name": "loss",
-    "value": 0.035166893154382706,
+    "value": 0.06243164464831352,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": -5274830965328455013,
+      "ctx_id": 3956617842028305678,
       "p_ctx": null,
       "name": "epoch",
       "iteration": 4,
       "value": "3"
     },
     "name": "delta::loop",
-    "value": 4.966503833000004,
+    "value": 4.342116375,
     "type": 3
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": -5274830965328455013,
+      "ctx_id": 3956617842028305678,
       "p_ctx": null,
       "name": "epoch",
       "iteration": 4,
       "value": "3"
     },
     "name": "val_acc",
-    "value": 97.5,
+    "value": 97.25,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": 147504631467054418,
+      "ctx_id": 931705128702323392,
       "p_ctx": {
-        "ctx_id": 815805699731220024,
+        "ctx_id": 6301974951618219522,
         "p_ctx": null,
         "name": "epoch",
         "iteration": 5,
@@ -461,17 +461,17 @@
       "value": null
     },
     "name": "loss",
-    "value": 0.0021698272321373224,
+    "value": 0.0006898008869029582,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": 6828178176557112386,
+      "ctx_id": 6355682950160875541,
       "p_ctx": {
-        "ctx_id": 815805699731220024,
+        "ctx_id": 6301974951618219522,
         "p_ctx": null,
         "name": "epoch",
         "iteration": 5,
@@ -482,17 +482,17 @@
       "value": null
     },
     "name": "loss",
-    "value": 0.003945027012377977,
+    "value": 0.011061645112931728,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": -5773885319436142240,
+      "ctx_id": -7247812245127214222,
       "p_ctx": {
-        "ctx_id": 815805699731220024,
+        "ctx_id": 6301974951618219522,
         "p_ctx": null,
         "name": "epoch",
         "iteration": 5,
@@ -503,73 +503,73 @@
       "value": null
     },
     "name": "loss",
-    "value": 0.002761571202427149,
+    "value": 0.006021023262292147,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": 815805699731220024,
+      "ctx_id": 6301974951618219522,
       "p_ctx": null,
       "name": "epoch",
       "iteration": 5,
       "value": "4"
     },
     "name": "delta::loop",
-    "value": 5.081232,
+    "value": 4.253262459000002,
     "type": 3
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": {
-      "ctx_id": 815805699731220024,
+      "ctx_id": 6301974951618219522,
       "p_ctx": null,
       "name": "epoch",
       "iteration": 5,
       "value": "4"
     },
     "name": "val_acc",
-    "value": 97.7,
+    "value": 98.0,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": null,
     "name": "delta::loop",
-    "value": 28.069539124999995,
+    "value": 22.286539042,
     "type": 3
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": null,
     "name": "accuracy",
-    "value": 97.85,
+    "value": 97.98,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": null,
     "name": "correct",
-    "value": 9785,
+    "value": 9798,
     "type": 1
   },
   {
     "projid": "ml_tutorial",
-    "tstamp": "2025-09-25T11:32:13",
+    "tstamp": "2025-10-01T10:35:33",
     "filename": "train.py",
     "ctx": null,
     "name": "delta::suffix",
-    "value": 0.47063054099999846,
+    "value": 0.44122962500000185,
     "type": 3
   }
 ]
