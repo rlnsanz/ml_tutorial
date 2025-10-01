@@ -128,6 +128,6 @@ with mlflow.start_run():
                 ),
             )
 
-        correct, total = validate(test_loader)
-        mlflow.log_metric("accuracy", flor.log("accuracy", 100 * correct / total))
-        mlflow.log_metric("correct", flor.log("correct", correct))
+    correct, total = validate(test_loader)
+    mlflow.log_metric("accuracy", flor.log("accuracy", 100 * correct / total))
+    mlflow.log_metric("correct", flor.log("correct", correct))

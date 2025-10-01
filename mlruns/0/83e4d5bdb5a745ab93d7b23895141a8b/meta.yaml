@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/erickduarte/git/ml_tutorial/mlruns/0/83e4d5bdb5a745ab93d7b23895141a8b/artifacts
+end_time: 1759345694113
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 83e4d5bdb5a745ab93d7b23895141a8b
+run_name: fun-wolf-3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759345689635
+status: 4
+tags: []
+user_id: erickduarte
