@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/erickduarte/git/ml_tutorial/mlruns/0/972b0ad510a54b6583f7d2bc0b7706ae/artifacts
+end_time: 1759514830834
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 972b0ad510a54b6583f7d2bc0b7706ae
+run_name: placid-horse-544
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759514808029
+status: 3
+tags: []
+user_id: erickduarte

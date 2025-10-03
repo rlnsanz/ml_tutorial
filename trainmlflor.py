@@ -115,7 +115,11 @@ with mlflow.start_run():
                 optimizer.step()
 
                 if (i + 1) % print_every == 0:
-                    mlflow.log_metric("loss", flor.log("loss", loss.item()))
+                    mlflow.log_metric(
+                        "loss",
+                        flor.log("loss", loss.item()),
+                        step=epoch * len(train_loader) + i,
+                    )
 
             correct, total = validate(get_val_loader())
             # flor.log("val_acc", 100 * correct / total)
