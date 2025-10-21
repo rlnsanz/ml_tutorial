@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/erickduarte/git/ml_tutorial/mlruns/0/4fb1d236924944a183bc5ccd1b31855c/artifacts
+end_time: 1761078989270
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 4fb1d236924944a183bc5ccd1b31855c
+run_name: unruly-shrimp-684
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761078966538
+status: 3
+tags: []
+user_id: erickduarte

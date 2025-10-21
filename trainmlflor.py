@@ -124,6 +124,9 @@ with mlflow.start_run():
             correct, total = validate(get_val_loader())
             # flor.log("val_acc", 100 * correct / total)
             mlflow.log_metric("val_acc", flor.log("val_acc", 100 * correct / total))
+            mlflow.log_metric(
+                "val_recall", flor.log("val_recall", 100 * correct / total)
+            )
 
     correct, total = validate(test_loader)
     mlflow.log_metric("accuracy", flor.log("accuracy", 100 * correct / total))
